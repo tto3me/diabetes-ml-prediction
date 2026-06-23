@@ -79,8 +79,8 @@ AI Project - Dataset/
 
 | Model | Accuracy | ROC-AUC |
 |-------|----------|---------|
-| Logistic Regression | ~77% | ~0.83 |
-| **Random Forest** | **~79%** | **~0.85** |
+| Logistic Regression | 70.8% | 0.8130 |
+| **Random Forest** | **77.9%** | **0.8192** |
 
 ### 🔑 Key Findings
 1. **Glucose** is the #1 predictor of diabetes (most important feature)
