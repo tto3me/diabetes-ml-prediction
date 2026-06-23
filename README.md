@@ -94,7 +94,7 @@ AI Project - Dataset/
 
 ```bash
 # 1. Clone the repo
-git clone https://github.com/YOUR_USERNAME/diabetes-ml-prediction.git
+git clone https://github.com/tto3me/diabetes-ml-prediction.git
 cd diabetes-ml-prediction
 
 # 2. Install dependencies
@@ -117,11 +117,12 @@ jupyter notebook diabetes_analysis.ipynb
 
 ## 👤 Author
 
-**[Your Name]**  
-📧 [your.email@example.com]  
-💼 [LinkedIn Profile](https://linkedin.com/in/your-handle)  
-🐙 [GitHub](https://github.com/your-handle)
+**Tohme Tohme**  
+📧 tohmepvgc@gmail.com  
+💼 [LinkedIn Profile](https://linkedin.com/in/tto3me)  
+🐙 [GitHub](https://github.com/tto3me)
 
 ---
 
 *⭐ If you found this project useful, please give it a star!*
+
